@@ -1,0 +1,27 @@
+nav a{
+    display: flex;
+}
+nav a{
+    padding: 10px;
+}
+img {
+    width: 400px;
+    height: 400%;
+}
+a{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration:none;
+    color: black;
+    font-size: 19px;
+}
+h1{
+    color: rgb(255, 101, 41);
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+footer{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration:none;
+    color: black;
+    font-size: 19px;
+}

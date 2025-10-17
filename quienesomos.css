@@ -1,0 +1,27 @@
+.contenedor{
+    width: 30 px;
+    margin: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.titulo{
+    cursor: pointer;
+    background-color: rgb(32, 72, 252);
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+.contenido{
+    display: none;
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+.contenido ul{
+    list-style-type: none;
+    padding-left: 0;
+}
+.contenido li{
+    margin-bottom: 5px;
+}
